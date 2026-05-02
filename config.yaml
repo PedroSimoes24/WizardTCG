@@ -1,0 +1,13 @@
+urls:
+  main_page: https://www.cardmarket.com/en
+
+language: English
+
+wishlists:
+  - gates
+
+sellers:
+ - thelotusmarket
+ - ruicasasnovas
+ - AdCardCollectibles
+
